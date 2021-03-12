@@ -1,2 +1,0 @@
-- SOCKS proxy support for socket adapter: https://docs.oracle.com/javase/7/docs/api/java/net/Socket.html#Socket(java.net.Proxy)
-- Create two different proxy setters that HTTP and SOCKS. `->setHTTPProxy(Proxy)` `->setSOCKSProxy(Proxy)`.
